@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ayesha's Mechatronics, engineering, electronics, design and creative portfolio.">
+<title>Ayesha | Mechatronics & Creative Portfolio</title>
+<style>
+:root{--ink:#202722;--muted:#66716a;--paper:#f6f5f0;--card:#fffefa;--green:#315b4b;--mint:#dce9df;--line:#e3e5de;--accent:#c77b5b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(246,245,240,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--green)}.navlinks{display:flex;gap:24px;font-size:.9rem;color:var(--muted)}.navlinks a:hover{color:var(--green)}
+.hero{padding:92px 0 78px;display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
+.kicker{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.99;letter-spacing:-.065em;margin:18px 0 22px;font-weight:800}
+h1 em{font-style:normal;color:var(--green)}.lead{font-size:1.12rem;color:var(--muted);max-width:620px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{padding:12px 18px;border-radius:999px;background:var(--green);color:white;font-weight:700;font-size:.9rem}.btn.secondary{background:transparent;color:var(--green);border:1px solid #b9c9bc}
+.hero-art{position:relative;min-height:390px;border-radius:28px;background:var(--mint);overflow:hidden;padding:22px;display:flex;align-items:center;justify-content:center}
+.hero-art img{width:78%;height:330px;object-fit:cover;border-radius:20px;box-shadow:0 18px 40px #1d392422;transform:rotate(2deg)}
+.stamp{position:absolute;right:20px;bottom:22px;background:var(--card);border-radius:16px;padding:12px 16px;font-size:.82rem;font-weight:750;box-shadow:0 8px 24px #1d39241a}
+section{padding:70px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.1;margin:8px 0}.sub{color:var(--muted);max-width:580px;margin:0}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}.about-panel{background:var(--green);color:#fff;border-radius:24px;padding:28px}.about-panel strong{font-size:2.2rem;display:block;line-height:1.1;margin-bottom:10px}.about-copy{font-size:1.05rem;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.tag{background:#e8eee8;color:#315b4b;padding:7px 12px;border-radius:99px;font-size:.82rem;font-weight:650}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .2s,box-shadow .2s}.project:hover{transform:translateY(-4px);box-shadow:0 14px 30px #1d392412}
+.project img{width:100%;height:220px;object-fit:cover;display:block;background:#e8e8e2}.project .body{padding:19px}.eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:var(--green);font-weight:800}.project h3{margin:7px 0;font-size:1.15rem}.project p{color:var(--muted);font-size:.92rem;margin:0}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:20px}.feature-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}.feature-card h3{margin:0 0 8px}.feature-card p{color:var(--muted);margin:0}.feature-card ul{padding-left:20px;color:var(--muted);margin-bottom:0}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:16px;background:#e9e7df;aspect-ratio:1/1}.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.gallery figure:hover img{transform:scale(1.05)}
+.video-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.video-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}.video-card video{width:100%;border-radius:13px;background:#161916;max-height:320px}.video-card h3{margin:12px 0 4px}.video-card p{margin:0;color:var(--muted);font-size:.9rem}
+.timeline{border-left:2px solid #c9d8cb;margin-left:8px;padding-left:25px;display:grid;gap:24px}.role{position:relative}.role:before{content:"";position:absolute;width:12px;height:12px;background:var(--accent);border:3px solid var(--paper);border-radius:50%;left:-33px;top:5px}.role h3{margin:0}.role .where{color:var(--green);font-weight:700;font-size:.9rem}.role p{margin:6px 0 0;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{padding:16px;border:1px solid var(--line);background:var(--card);border-radius:14px;font-weight:700}.skill small{display:block;color:var(--muted);font-weight:500;margin-top:4px}
+.contact{background:#203c31;color:#fff;border-radius:28px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact p{color:#d1ded4;margin:8px 0 0}.contact .btn{background:#fff;color:var(--green);white-space:nowrap}
+footer{padding:28px 0;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:800px){.hero,.about{grid-template-columns:1fr}.hero{padding:60px 0}.hero-art{min-height:300px}.hero-art img{height:260px}.grid{grid-template-columns:repeat(2,1fr)}.skills{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}nav{height:auto;min-height:64px;align-items:flex-start;padding:15px 0;flex-direction:column}.navlinks{gap:14px;flex-wrap:wrap;font-size:.82rem}.grid,.feature,.video-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}section{padding:52px 0}.contact{padding:28px;display:block}.contact .btn{display:inline-block;margin-top:20px}footer{display:block}}
+
+/* Dark electronic visual system */
+:root{
+ --ink:#ededed;--muted:#a0a0a0;--paper:#101112;--card:#191b1d;
+ --green:#d7dadd;--mint:#17191b;--line:#303336;--accent:#bfc4c8;
+}
+body{background:#101112;color:#ededed}
+header{background:rgba(16,17,18,.92);border-bottom:1px solid #303336}
+.brand span,.kicker,h1 em,.eyebrow,.role .where{color:#c8cdd1}
+.navlinks{color:#a0a0a0}.navlinks a:hover{color:#fff}
+.hero{min-height:calc(100vh - 70px);padding:76px 0 84px;gap:48px}
+.kicker{letter-spacing:.19em;color:#b7bdc2}
+h1{font-size:clamp(4.2rem,10vw,8.2rem);letter-spacing:-.085em;line-height:.88;margin:24px 0 26px}
+h1 em{color:#8f969c}
+.name-title{font-weight:850}
+.lead{font-size:1.16rem;color:#b0b4b7;max-width:560px}
+.btn{background:#e5e7e9;color:#101112;border:1px solid #e5e7e9;border-radius:5px}
+.btn.secondary{background:transparent;color:#e5e7e9;border:1px solid #62676b}
+.btn:hover{background:#fff;color:#101112}
+.hero-art{min-height:440px;border-radius:4px;background:#080909;border:1px solid #34383b;padding:12px}
+.hero-art:after{content:"";position:absolute;inset:12px;border:1px solid #33383c;pointer-events:none}
+.hero-art img{width:100%;height:410px;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:0;box-shadow:none;transform:none;opacity:.96}
+.stamp{right:22px;bottom:22px;background:#1c1f21;color:#e4e6e8;border:1px solid #4b5054;border-radius:3px;font-size:.68rem;letter-spacing:.12em}
+section{border-top:1px solid #242729}
+.about-panel{background:#1b1e20;color:#f0f0f0;border:1px solid #3a3e41;border-radius:4px}
+.about-copy,.sub,.project p,.feature-card p,.role p,.project .body p{color:#a5aaae}
+.tag{background:#24282b;color:#d8dcdf;border:1px solid #3a3f43;border-radius:3px}
+.project,.feature-card,.video-card,.skill{background:#191b1d;border:1px solid #34383b;border-radius:4px;color:#e8e9ea}
+.project:hover{box-shadow:0 12px 30px #0008}
+.project img{background:#111}
+.eyebrow{color:#b8bec2}
+.gallery figure{border-radius:3px;background:#17191b;border:1px solid #303438}
+.video-card video{border-radius:3px}
+.timeline{border-left-color:#555b60}
+.role:before{background:#d0d4d7;border-color:#101112}
+.contact{background:#1b1e20;border:1px solid #3b4044;border-radius:4px}
+.contact p{color:#b6bbbf}
+.contact .btn{background:#e5e7e9;color:#101112}
+footer{color:#858b90}
+
+
+.project-gallery{display:grid;grid-template-columns:1fr;gap:8px;margin-top:13px}
+.project-gallery img{width:100%;height:135px;object-fit:cover;border:1px solid #34383b;border-radius:3px}
+
+
+.certificate-photo{width:min(100%,540px);margin:24px auto 0;text-align:center}
+.certificate-photo img{display:block;width:100%;max-height:340px;object-fit:contain;margin:0 auto;border:1px solid var(--line);border-radius:12px;background:#111}
+.certificate-photo figcaption{padding:9px 8px 0;color:var(--muted);font-size:.84rem}
+.sumo-experience-photo{width:min(100%,430px);margin:14px 0 0}
+.sumo-experience-photo img{display:block;width:100%;height:auto;max-height:280px;object-fit:cover;border:1px solid var(--line);border-radius:12px}
+.solidworks-project img{height:220px;object-fit:contain;padding:5px;background:#101112}
+.solidworks-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:560px){.solidworks-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#top">AYESHA<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#creative">Creative</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main id="top">
+<div class="wrap hero">
+<div>
+<div class="kicker">MECHATRONICS / ENGINEERING PORTFOLIO</div>
+<h1 class="name-title">AYESHA<br><em>JAMIL.</em></h1>
+<p class="lead">Mechatronics student focused on electronics, robotics and design.</p>
+<div class="actions"><a class="btn" href="#projects">Explore my work ↓</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+</div>
+<div class="hero-art"><img src="assets/circuit-cover.jpg" alt="Monochrome electronic circuit board graphic"><div class="stamp">ELECTRONICS · ROBOTICS · DESIGN</div></div>
+</div>
+
+<section id="about"><div class="wrap about">
+<div class="about-panel"><strong>Engineering meets imagination.</strong><span>I like projects that turn concepts into something tangible — from a circuit board or a working prototype to a handmade piece of art.</span></div>
+<div><div class="kicker">A little about me</div><h2>Learning by making.</h2>
+<p class="about-copy">I am pursuing Mechatronics at Air University, where I am developing skills across mechanical design, electronics, programming and control. My interests include robotics, embedded systems and prosthetic design. Alongside engineering, I explore illustration, painting and handmade crafts — creative work that strengthens my attention to detail and visual thinking.</p>
+<div class="tags"><span class="tag">Mechatronics</span><span class="tag">Prosthetic design interest</span><span class="tag">Embedded systems</span><span class="tag">PCB design</span><span class="tag">STEM education</span><span class="tag">Creative arts</span></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Selected work</div><h2>Engineering & projects</h2><p class="sub">Practical builds, electronics prototypes, robotics and automation projects.</p></div></div>
+<div class="grid">
+<article class="project"><img src="assets/34228.jpg" alt="Electronic circuit prototype with LEDs and terminal blocks"><div class="body"><div class="eyebrow">Electronics</div><h3>Electronic Circuit Prototype</h3><p>Hands-on circuit assembly using electronic components, indicators and terminal connections.</p></div></article>
+<article class="project"><img src="assets/34235.jpg" alt="PCB layout in Proteus"><div class="body"><div class="eyebrow">PCB design</div><h3>PCB Layout in Proteus</h3><p>Component placement, board layout and copper-track routing using Proteus ARES.</p></div></article>
+<article class="project"><img src="assets/34233.jpg" alt="Fabricated printed circuit boards"><div class="body"><div class="eyebrow">Fabrication</div><h3>PCB Fabrication</h3><p>Physical circuit boards produced from a designed layout, including tracks and drilled pads.</p></div></article>
+<article class="project"><img src="assets/34222.jpg" alt="Four-level water-level indicator PCB layout designed in Proteus"><div class="body"><div class="eyebrow">PCB design · Electronics</div><h3>Water-Level Indicator PCB</h3><p>Designed a four-level water-level indicator circuit layout in Proteus, with labelled level connections and routed copper tracks.</p></div></article>
+<article class="project"><img src="assets/34260.jpg" alt="Assembled water-level indicator circuit prototype"><div class="body"><div class="eyebrow">Electronics · Prototyping</div><h3>Water-Level Indicator Prototype</h3><p>Assembled the circuit on a board with indicator LEDs, electronic components and terminal connections.</p></div></article>
+<article class="project"><img src="assets/conveyor-counter-demo.jpg" alt="Conveyor counter demonstration with display and conveyor belt"><div class="body"><div class="eyebrow">Automation · Embedded systems</div><h3>Conveyor Counter</h3><p>Built a conveyor-based item-counting prototype using an ESP32-S3 and an IR sensor, with a live count display and dashboard.</p><div class="project-gallery"><img src="assets/project-showcase-overview.jpg" alt="Conveyor counter and other engineering prototypes displayed together"></div></div></article>
+<article class="project"><img src="assets/motorised-road-model.jpg" alt="Motorised road model prototype with motor, switch and battery"><div class="body"><div class="eyebrow">Mechatronics · Mechanisms</div><h3>Motorised Road Model</h3><p>Developed a physical road-and-motor mechanism model, integrating a DC motor, power supply, switch and mechanical structure.</p></div></article>
+<article class="project"><img src="assets/robo-sumo-robot.jpg" alt="Robo Sumo Wars robot with its internal electronics and drive components"><div class="body"><div class="eyebrow">Robotics · Competition</div><h3>Robo Sumo Wars</h3><p>Designed and assembled a sumo robot for participation in the Robo Sumo Wars at Air Nexus, Air University.</p></div></article>
+</div>
+<div class="solidworks-section">
+<div class="section-head" style="margin-top:54px"><div><div class="kicker">CAD practice</div><h2>SolidWorks Basic Projects</h2><p class="sub">A collection of introductory 3D part-modelling exercises completed in SolidWorks, using features such as extrudes, cuts, holes and fillets.</p></div></div>
+<div class="grid solidworks-grid">
+<article class="project solidworks-project"><img src="assets/solidworks-basic-part-15.webp" alt="SolidWorks basic part model with a rounded flange and mounting holes"><div class="body"><div class="eyebrow">SolidWorks · Part modelling</div><h3>Flanged Support Bracket</h3><p>Created a 3D mechanical part with a shaped flange, mounting holes and a supporting base.</p></div></article>
+<article class="project solidworks-project"><img src="assets/solidworks-basic-part-14.webp" alt="SolidWorks clevis-style mechanical part with two raised lugs"><div class="body"><div class="eyebrow">SolidWorks · Part modelling</div><h3>Clevis Bracket</h3><p>Modelled a bracket with paired raised lugs, circular openings and an elongated base slot.</p></div></article>
+<article class="project solidworks-project"><img src="assets/solidworks-basic-part-17.webp" alt="SolidWorks angled support bracket with a circular boss and hole"><div class="body"><div class="eyebrow">SolidWorks · Part modelling</div><h3>Angled Support Bracket</h3><p>Practised building a support component using extruded geometry, a circular boss and a through-hole.</p></div></article>
+<article class="project solidworks-project"><img src="assets/solidworks-basic-part-13.webp" alt="SolidWorks base component with a raised circular eyelet"><div class="body"><div class="eyebrow">SolidWorks · Part modelling</div><h3>Base with Circular Eyelet</h3><p>Designed a basic mounting component featuring a rectangular base and a raised circular eyelet.</p></div></article>
+</div></div></section>
+
+<section id="experience"><div class="wrap">
+<div class="kicker">What I've been involved in</div><h2>Experience</h2>
+<div class="timeline">
+<div class="role"><h3>STEM / Electronics Teaching Intern</h3><div class="where">Streamworks</div><p>Teaching young children the fundamentals of Snap Circuits and introductory Arduino concepts through guided, hands-on activities. The Snap Circuits kit and electronics-learning photographs in this portfolio document activities from this internship.</p>
+<div class="gallery" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr));max-width:520px">
+<figure><img src="assets/34279.jpg" alt="Snap Circuits kit used during the Streamworks teaching internship"></figure>
+<figure><img src="assets/34280.jpg" alt="Electronics learning kit used during the Streamworks teaching internship"></figure>
+</div></div>
+<div class="role"><h3>STEM Teaching Intern</h3><div class="where">Air University</div><p>Supported STEM learning activities for children, helping introduce technical ideas through practical demonstrations and engagement.</p></div>
+
+<div class="role air-nexus-role"><h3>Robo Sumo Wars Participant</h3><div class="where">Air Nexus · Air University</div><p>Participated in the Robo Sumo Wars at Air Nexus, showcasing a sumo robot prototype and practical work in robotics, mechanical assembly and electronics.</p>
+<figure class="sumo-experience-photo"><img src="assets/robo-sumo-robot.jpg" alt="Robo Sumo Wars robot prototype"></figure>
+</div>
+</div>
+<div id="achievements" style="margin-top:52px">
+<div class="kicker">Recognition & milestones</div><h2>Achievements</h2>
+<div class="feature" style="margin-top:20px">
+<div class="feature-card"><h3>Model United Nations — Honourable Mention</h3><p>Received an Honourable Mention (HM) for participation and performance at a Model United Nations conference.</p></div>
+<div class="feature-card"><h3>Top 10 — SSC & FSc</h3><p>Secured a position among the top 10 students in college during both SSC and FSc.</p></div>
+<div class="feature-card"><h3>STEM Activities — 1st Position</h3><p>Recognised with first position in STEM activities (2023–24) at Margalla Educational Institutions.</p></div>
+<div class="feature-card"><h3>Kangaroo Math — Bronze Medal</h3><p>Awarded a bronze medal in the Kangaroo Sans Frontières Pakistan competition.</p></div>
+</div>
+
+<figure class="certificate-photo">
+  <img src="assets/34290.jpg" alt="Certificates and awards including STEM activity recognition and Kangaroo competition medal">
+  <figcaption>Selected certificates and academic recognitions.</figcaption>
+</figure>
+
+</div>
+</div></section>
+
+<section id="creative"><div class="wrap">
+<div class="kicker">Beyond engineering</div><h2>Creative studio</h2><p class="sub" style="margin-bottom:25px">A collection of handmade crafts, illustration, painting and decorative experiments.</p>
+<div class="gallery">
+<figure><img src="assets/34284.jpg" alt="Handmade paper flower bouquet"></figure>
+<figure><img src="assets/34281.jpg" alt="Miniature handmade house model"></figure>
+<figure><img src="assets/34275.jpg" alt="Fish painting on a wooden panel"></figure>
+<figure><img src="assets/34282.jpg" alt="Pixel-inspired handmade cube"></figure>
+<figure><img src="assets/34274.jpg" alt="Handmade mushroom sculpture"></figure>
+<figure><img src="assets/34276.jpg" alt="Handmade illustrated gift tags"></figure>
+<figure><img src="assets/34272.jpg" alt="Floral handmade card illustration"></figure>
+<figure><img src="assets/34271.jpg" alt="Floral decorative artwork"></figure>
+<figure><img src="assets/34270.jpg" alt="Painted insect designs on cork"></figure>
+<figure><img src="assets/34225.jpg" alt="Handmade creative project"></figure>
+<figure><img src="assets/34219.jpg" alt="Handmade creative project"></figure>
+<figure><img src="assets/34266.jpg" alt="Creative project"></figure>
+<figure><img src="assets/34251.jpg" alt="Handmade pixel-art cube craft"></figure>
+<figure><img src="assets/34246.jpg" alt="Hand-painted moon phases artwork on a dark background"></figure>
+<figure><img src="assets/34239.jpg" alt="Hand-painted beetle illustrations on cork coasters"></figure>
+</div>
+</div></section>
+
+
+<section><div class="wrap"><div class="kicker">Tools & strengths</div><h2>Skills I'm building</h2>
+<div class="skills">
+<div class="skill">SolidWorks<small>3D CAD & mechanical design</small></div><div class="skill">Proteus<small>Circuit simulation & PCB layout</small></div>
+<div class="skill">MATLAB<small>Computation & engineering</small></div><div class="skill">Blender<small>3D modelling</small></div>
+<div class="skill">Arduino<small>Embedded systems basics</small></div><div class="skill">Electronics<small>Circuits & prototyping</small></div>
+<div class="skill">Creative design<small>Sketching, painting & crafts</small></div><div class="skill">STEM teaching<small>Explaining through practice</small></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker" style="color:#c8dfcf">Let's connect</div><h2>Have an idea or opportunity?</h2><p>I'd love to connect, learn and collaborate on engineering, robotics and creative projects.</p></div><a class="btn" href="https://github.com/ayeshamechtro-design" target="_blank" rel="noopener">GitHub profile ↗</a></div></div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Ayesha · Portfolio</span><span>Made with curiosity and a hands-on mindset.</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
